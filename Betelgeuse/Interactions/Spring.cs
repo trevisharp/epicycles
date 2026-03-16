@@ -1,4 +1,4 @@
-namespace Betelgeuse;
+namespace Betelgeuse.Interactions;
 
 public class Spring
 {

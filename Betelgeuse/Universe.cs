@@ -1,9 +1,9 @@
 namespace Betelgeuse;
 
 /// <summary>
-/// The world simulation.
+/// The universe simulation.
 /// </summary>
-public class World
+public class Universe
 {
     public Simulation Simulation { get; set; } = Simulation.Best(0.04f);
 
